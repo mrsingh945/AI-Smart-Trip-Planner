@@ -8,4 +8,5 @@ pydantic
 folium
 streamlit-folium
 geopy 
-reportlab
+reportlab  
+selenium
