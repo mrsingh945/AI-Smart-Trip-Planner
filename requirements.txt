@@ -9,4 +9,5 @@ folium
 streamlit-folium
 geopy 
 reportlab  
-selenium
+selenium 
+webdriver_manager
