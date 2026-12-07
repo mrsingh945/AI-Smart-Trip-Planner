@@ -7,3 +7,4 @@ requests
 pydantic
 folium
 streamlit-folium
+geopy
